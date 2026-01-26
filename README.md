@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-I'm Sara, I'm building [AI Directory](https://aidirectory.wiki/).
+I'm Sara, I'm building **Boring College**. I'm curating [Awesome Postgres Books](https://github.com/sara8086/PostgresBooks). support me with a ⭐
+
 <!--
 **sara8086/sara8086** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
